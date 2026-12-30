@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quelle culture planter ?</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="planche">
+
+    <!-- Colonne de gauche : titre et relevé (les 7 mesures envoyées à l'API) -->
+    <div class="marge">
+      <header class="cartouche titre">
+        <h1>Quelle culture planter&nbsp;?</h1>
+        <p>Indiquez l'analyse de votre sol et votre climat : un modèle d'apprentissage automatique propose la culture la plus adaptée parmi 22.</p>
+      </header>
+
+      <form id="formulaire" class="cartouche releve" novalidate>
+        <h2>Relevé</h2>
+
+        <fieldset>
+          <legend>Sol</legend>
+          <div class="grille">
+            <label class="champ">
+              <span class="nom">Azote (N)</span>
+              <input name="N" type="number" step="any" inputmode="decimal" required>
+              <span class="aide">0 à 140</span>
+            </label>
+            <label class="champ">
+              <span class="nom">Phosphore (P)</span>
+              <input name="P" type="number" step="any" inputmode="decimal" required>
+              <span class="aide">5 à 145</span>
+            </label>
+            <label class="champ">
+              <span class="nom">Potassium (K)</span>
+              <input name="K" type="number" step="any" inputmode="decimal" required>
+              <span class="aide">5 à 205</span>
+            </label>
+            <label class="champ">
+              <span class="nom">pH</span>
+              <input name="ph" type="number" step="any" inputmode="decimal" required>
+              <span class="aide">3,5 à 9,9</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Climat</legend>
+          <label class="choix-gouvernorat">
+            <span class="nom">Remplir depuis un gouvernorat</span>
+            <select id="choix-gouvernorat">
+              <option value="">Choisir sur la carte ou ici…</option>
+            </select>
+          </label>
+          <div class="grille grille-3">
+            <label class="champ">
+              <span class="nom">Température</span>
+              <span class="saisie"><input name="temperature" type="number" step="any" inputmode="decimal" required><span class="unite">°C</span></span>
+              <span class="aide">9 à 44</span>
+            </label>
+            <label class="champ">
+              <span class="nom">Humidité</span>
+              <span class="saisie"><input name="humidite" type="number" step="any" inputmode="decimal" required><span class="unite">%</span></span>
+              <span class="aide">14 à 100</span>
+            </label>
+            <label class="champ">
+              <span class="nom">Pluie</span>
+              <span class="saisie"><input name="pluie" type="number" step="any" inputmode="decimal" required><span class="unite">mm</span></span>
+              <span class="aide">20 à 300</span>
+            </label>
+          </div>
+          <p class="origine-climat" id="origine-climat">Saisie libre, ou cliquez un gouvernorat sur la carte.</p>
+        </fieldset>
+
+        <div class="exemples">
+          <span class="nom">Profils du jeu de données</span>
+          <div class="exemples-liste" id="exemples"></div>
+        </div>
+
+        <label class="case">
+          <input type="checkbox" name="filtre_tunisie" id="filtre-tunisie">
+          <span>Proposer seulement des cultures présentes en Tunisie</span>
+        </label>
+
+        <p class="erreur-globale" id="erreur-globale" role="alert" hidden></p>
+        <button type="submit" class="bouton" id="bouton">Recommander une culture</button>
+      </form>
+    </div>
+
+    <!-- Colonne centrale : la carte des 24 gouvernorats (dessinée par app.js) -->
+    <section class="carte" aria-label="Carte de la Tunisie">
+      <div class="cadre" id="cadre">
+        <svg id="svg-carte" role="img" aria-labelledby="carte-titre"></svg>
+        <div class="infobulle" id="infobulle" hidden></div>
+
+        <div class="cartouche legende" id="legende">
+        <div class="legende-tete">
+          <p class="legende-titre" id="carte-titre">Pluie moyenne mensuelle</p>
+          <div class="couches" role="group" aria-label="Couche affichée">
+            <button type="button" data-couche="pluie" aria-pressed="true">Pluie</button>
+            <button type="button" data-couche="temperature" aria-pressed="false">Température</button>
+            <button type="button" data-couche="aptitude" aria-pressed="false" disabled>Aptitude</button>
+          </div>
+        </div>
+        <ol class="classes" id="classes"></ol>
+          <p class="legende-source" id="legende-source">Normales 1991-2020 au chef-lieu, ERA5</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colonne de droite : l'avis renvoyé par l'API -->
+    <section class="cartouche avis" id="resultat" aria-live="polite">
+      <div class="vide" id="vide">
+        <h2>Avis</h2>
+        <p>Choisissez un gouvernorat sur la carte pour remplir le climat, puis indiquez votre sol. Pour essayer tout de suite, prenez un profil du jeu de données.</p>
+        <p class="vide-note">La carte se colorera ensuite selon les régions où la culture proposée conviendrait, avec votre sol.</p>
+      </div>
+
+      <article class="fiche" id="fiche" hidden>
+        <h2 class="nom-culture" id="nom-culture"></h2>
+        <p class="latin" id="latin"></p>
+
+        <figure class="figure">
+          <img id="photo" alt="">
+          <figcaption id="legende-photo"></figcaption>
+        </figure>
+
+        <p class="confiance"><strong id="probabilite"></strong><span>de probabilité selon le modèle</span></p>
+        <p class="note" id="note" hidden></p>
+        <ul class="statuts" id="statuts"></ul>
+        <p class="conseil" id="conseil"></p>
+        <p class="regions-carte" id="regions-carte" hidden></p>
+
+        <div class="bloc" id="bloc-avertissements" hidden>
+          <h3>À vérifier</h3>
+          <ul class="liste avertissements" id="avertissements"></ul>
+        </div>
+
+        <div class="bloc">
+          <h3>Les 3 meilleures options</h3>
+          <ol class="top3" id="top3"></ol>
+        </div>
+
+        <div class="bloc">
+          <h3>Conseils pour votre sol</h3>
+          <ul class="liste" id="conseils-sol"></ul>
+        </div>
+
+        <div class="bloc secheresse">
+          <button type="button" class="bouton-secondaire" id="bouton-secheresse">Simuler une sécheresse (pluie −30 %)</button>
+          <p class="secheresse-resultat" id="secheresse-resultat" hidden></p>
+        </div>
+      </article>
+    </section>
+  </div>
+
+  <footer class="pied">
+    <p>Modèle : forêt aléatoire entraînée sur le jeu de données Kaggle « Crop Recommendation » (2 200 sols, 22 cultures). Ces données ne viennent pas de Tunisie : la recommandation est une aide, pas un diagnostic agronomique.</p>
+    <p>Climat : réanalyse ERA5 via Open-Meteo (CC BY 4.0). Limites des gouvernorats : geoBoundaries, © contributeurs OpenStreetMap (ODbL). Pays voisins : Natural Earth. Photos : Wikimedia Commons (voir images/CREDITS.md).</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

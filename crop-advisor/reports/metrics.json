@@ -1,0 +1,49 @@
+{
+  "modele": "RandomForestClassifier",
+  "hyperparametres": {
+    "n_estimators": 300,
+    "max_depth": 15,
+    "min_samples_leaf": 1
+  },
+  "test": {
+    "Exactitude (accuracy)": 0.9932,
+    "Précision (macro)": 0.9935,
+    "Rappel (macro)": 0.9932,
+    "F1-score (macro)": 0.9932,
+    "Exactitude top 3": 1.0
+  },
+  "comparaison_cv": [
+    {
+      "Modèle": "Naive Bayes",
+      "Exactitude (CV)": 0.9949,
+      "F1-macro (CV)": 0.9949,
+      "Log-loss (CV)": 0.0158
+    },
+    {
+      "Modèle": "Forêt aléatoire",
+      "Exactitude (CV)": 0.9943,
+      "F1-macro (CV)": 0.9943,
+      "Log-loss (CV)": 0.0603
+    },
+    {
+      "Modèle": "Arbre de décision",
+      "Exactitude (CV)": 0.9858,
+      "F1-macro (CV)": 0.9858,
+      "Log-loss (CV)": 0.4772
+    },
+    {
+      "Modèle": "Régression logistique",
+      "Exactitude (CV)": 0.9778,
+      "F1-macro (CV)": 0.9776,
+      "Log-loss (CV)": 0.0595
+    },
+    {
+      "Modèle": "KNN",
+      "Exactitude (CV)": 0.9682,
+      "F1-macro (CV)": 0.968,
+      "Log-loss (CV)": 0.1886
+    }
+  ],
+  "erreurs_test": 3,
+  "taille_test": 440
+}

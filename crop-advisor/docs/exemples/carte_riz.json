@@ -1,0 +1,255 @@
+{
+  "culture": {
+    "code": "rice",
+    "conseil": "Culture inondée, très gourmande en eau : à éviter en zone de sécheresse.",
+    "eau": "élevé",
+    "image": "images/rice.jpg",
+    "latin": "Oryza sativa",
+    "nom": "Riz",
+    "regions": "",
+    "tunisie": false
+  },
+  "filtre_tunisie": false,
+  "gouvernorats": [
+    {
+      "code": "TN-11",
+      "meilleure": {
+        "code": "maize",
+        "nom": "Maïs",
+        "probabilite": 0.23
+      },
+      "nom": "Tunis",
+      "probabilite": 0.05
+    },
+    {
+      "code": "TN-12",
+      "meilleure": {
+        "code": "watermelon",
+        "nom": "Pastèque",
+        "probabilite": 0.2167
+      },
+      "nom": "Ariana",
+      "probabilite": 0.0867
+    },
+    {
+      "code": "TN-13",
+      "meilleure": {
+        "code": "maize",
+        "nom": "Maïs",
+        "probabilite": 0.2333
+      },
+      "nom": "Ben Arous",
+      "probabilite": 0.05
+    },
+    {
+      "code": "TN-14",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.34
+      },
+      "nom": "Manouba",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-21",
+      "meilleure": {
+        "code": "watermelon",
+        "nom": "Pastèque",
+        "probabilite": 0.22
+      },
+      "nom": "Nabeul",
+      "probabilite": 0.0867
+    },
+    {
+      "code": "TN-22",
+      "meilleure": {
+        "code": "maize",
+        "nom": "Maïs",
+        "probabilite": 0.23
+      },
+      "nom": "Zaghouan",
+      "probabilite": 0.05
+    },
+    {
+      "code": "TN-23",
+      "meilleure": {
+        "code": "watermelon",
+        "nom": "Pastèque",
+        "probabilite": 0.32
+      },
+      "nom": "Bizerte",
+      "probabilite": 0.1233
+    },
+    {
+      "code": "TN-31",
+      "meilleure": {
+        "code": "maize",
+        "nom": "Maïs",
+        "probabilite": 0.2367
+      },
+      "nom": "Béja",
+      "probabilite": 0.0567
+    },
+    {
+      "code": "TN-32",
+      "meilleure": {
+        "code": "maize",
+        "nom": "Maïs",
+        "probabilite": 0.2367
+      },
+      "nom": "Jendouba",
+      "probabilite": 0.0567
+    },
+    {
+      "code": "TN-33",
+      "meilleure": {
+        "code": "maize",
+        "nom": "Maïs",
+        "probabilite": 0.2267
+      },
+      "nom": "Le Kef",
+      "probabilite": 0.0467
+    },
+    {
+      "code": "TN-34",
+      "meilleure": {
+        "code": "maize",
+        "nom": "Maïs",
+        "probabilite": 0.2333
+      },
+      "nom": "Siliana",
+      "probabilite": 0.0533
+    },
+    {
+      "code": "TN-41",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Kairouan",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-42",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Kasserine",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-43",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Sidi Bouzid",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-51",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Sousse",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-52",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Monastir",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-53",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Mahdia",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-61",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Sfax",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-71",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Gafsa",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-72",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Tozeur",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-73",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Kébili",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-81",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Gabès",
+      "probabilite": 0.04
+    },
+    {
+      "code": "TN-82",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Médenine",
+      "probabilite": 0.0367
+    },
+    {
+      "code": "TN-83",
+      "meilleure": {
+        "code": "muskmelon",
+        "nom": "Melon",
+        "probabilite": 0.3533
+      },
+      "nom": "Tataouine",
+      "probabilite": 0.0367
+    }
+  ]
+}

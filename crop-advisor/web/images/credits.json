@@ -1,0 +1,156 @@
+{
+  "rice": {
+    "fichier": "File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg",
+    "auteur": "China News Service",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg",
+    "ext": ".jpg"
+  },
+  "maize": {
+    "fichier": "File:Yellow Corn on the Cob (35115370841).jpg",
+    "auteur": "Willis Lam",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yellow_Corn_on_the_Cob_(35115370841).jpg",
+    "ext": ".jpg"
+  },
+  "chickpea": {
+    "fichier": "File:Chickpeas (2) (3150326752).jpg",
+    "auteur": "Harsha K R from Bangalore, India",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chickpeas_(2)_(3150326752).jpg",
+    "ext": ".jpg"
+  },
+  "kidneybeans": {
+    "fichier": "File:Red_Rajma_BNC.jpg",
+    "auteur": "Prathyush Thomas",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:Red_Rajma_BNC.jpg",
+    "ext": ".jpg"
+  },
+  "pigeonpeas": {
+    "fichier": "File:Pigeon peas dried (cropped).jpg",
+    "auteur": "David E Mead",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pigeon_peas_dried_(cropped).jpg",
+    "ext": ".jpg"
+  },
+  "mothbeans": {
+    "fichier": "File:Matki.JPG",
+    "auteur": "Lalitstar at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Matki.JPG",
+    "ext": ".jpg"
+  },
+  "mungbean": {
+    "fichier": "File:Mung_beans_(Vigna_radiata).jpg",
+    "auteur": "Ivar Leidus",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mung_beans_(Vigna_radiata).jpg",
+    "ext": ".jpg"
+  },
+  "blackgram": {
+    "fichier": "File:Black_gram.jpg",
+    "auteur": "Sanjay Acharya",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Black_gram.jpg",
+    "ext": ".jpg"
+  },
+  "lentil": {
+    "fichier": "File:3_types_of_lentil.png",
+    "auteur": "User:Justinc",
+    "licence": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:3_types_of_lentil.png",
+    "ext": ".png"
+  },
+  "pomegranate": {
+    "fichier": "File:Pomegranate_Juice_(2019).jpg",
+    "auteur": "Augustus Binu : flickr",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
+    "ext": ".jpg"
+  },
+  "banana": {
+    "fichier": "File:Bananavarieties.jpg",
+    "auteur": "TimothyPilgrim",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+    "ext": ".jpg"
+  },
+  "mango": {
+    "fichier": "File:Mangos_-_single_and_halved.jpg",
+    "auteur": "Ivar Leidus",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+    "ext": ".jpg"
+  },
+  "grapes": {
+    "fichier": "File:Grapes,_Rostov-on-Don,_Russia.jpg",
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg",
+    "ext": ".jpg"
+  },
+  "watermelon": {
+    "fichier": "File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+    "auteur": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+    "ext": ".jpg"
+  },
+  "muskmelon": {
+    "fichier": "File:Canteloupe and cross section.jpg",
+    "auteur": "fir0002",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:Canteloupe_and_cross_section.jpg",
+    "ext": ".jpg"
+  },
+  "apple": {
+    "fichier": "File:Pink_lady_and_cross_section.jpg",
+    "auteur": "fir0002",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:Pink_lady_and_cross_section.jpg",
+    "ext": ".jpg"
+  },
+  "orange": {
+    "fichier": "File:Oranges_-_whole-halved-segment.jpg",
+    "auteur": "Ivar Leidus",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+    "ext": ".jpg"
+  },
+  "papaya": {
+    "fichier": "File:Halved papayas.jpg",
+    "auteur": "Jburgos",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Halved_papayas.jpg",
+    "ext": ".jpg"
+  },
+  "coconut": {
+    "fichier": "File:Coconut on white background.jpg",
+    "auteur": "Filo gèn'",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Coconut_on_white_background.jpg",
+    "ext": ".jpg"
+  },
+  "cotton": {
+    "fichier": "File:CottonPlant.JPG",
+    "auteur": "",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:CottonPlant.JPG",
+    "ext": ".jpg"
+  },
+  "jute": {
+    "fichier": "File:Jute_-_Kolkata_2003-10-31_00538.JPG",
+    "auteur": "Biswarup Ganguly",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jute_-_Kolkata_2003-10-31_00538.JPG",
+    "ext": ".jpg"
+  },
+  "coffee": {
+    "fichier": "File:Roasted_coffee_beans.jpg",
+    "auteur": "MarkSweep",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+    "ext": ".jpg"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "info": {
+    "name": "Assistant agricole - API Flask",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Requêtes de test de l'API de recommandation de cultures. Lancer d'abord : python api/app.py"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5050"
+    }
+  ],
+  "item": [
+    {
+      "name": "Santé de l'API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/sante",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "sante"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Liste des cultures",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/cultures",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "cultures"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Prédire : profil orange",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/predire",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "predire"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"N\": 19,\n  \"P\": 16,\n  \"K\": 10,\n  \"temperature\": 22.9,\n  \"humidite\": 92,\n  \"ph\": 7.0,\n  \"pluie\": 111\n}"
+        }
+      }
+    },
+    {
+      "name": "Prédire : sol de riz avec filtre Tunisie",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/predire",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "predire"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"N\": 90,\n  \"P\": 42,\n  \"K\": 43,\n  \"temperature\": 20.9,\n  \"humidite\": 82,\n  \"ph\": 6.5,\n  \"pluie\": 202.9,\n  \"filtre_tunisie\": true\n}"
+        }
+      }
+    },
+    {
+      "name": "Erreur 400 : pH impossible et pluie manquante",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/predire",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "predire"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"N\": 90,\n  \"P\": 42,\n  \"K\": 43,\n  \"temperature\": 20.9,\n  \"humidite\": 82,\n  \"ph\": 15\n}"
+        }
+      }
+    },
+    {
+      "name": "Climat des 24 gouvernorats",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/gouvernorats",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "gouvernorats"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Carte : probabilité du riz par gouvernorat",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/carte",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "carte"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"N\": 90,\n  \"P\": 42,\n  \"K\": 43,\n  \"ph\": 6.5,\n  \"culture\": \"rice\"\n}"
+        }
+      }
+    }
+  ]
+}
